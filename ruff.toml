@@ -1,0 +1,6 @@
+extend-exclude = ["*.ipynb"]
+target-version = "py39"
+
+[lint]
+select = ["E", "F", "I", "B"]
+ignore = ["B008"]  # FastAPI declares dependencies in argument defaults

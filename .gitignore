@@ -1,0 +1,19 @@
+# Secrets
+.env
+
+# Model weights: see README.md
+*.pth
+*.trt
+*.weights
+
+# Python
+__pycache__/
+.venv/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+
+# Frames saved while driving
+detected_img/

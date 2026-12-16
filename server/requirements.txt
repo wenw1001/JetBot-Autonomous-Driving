@@ -1,0 +1,4 @@
+fastapi
+openai>=1.0
+python-multipart
+uvicorn[standard]
